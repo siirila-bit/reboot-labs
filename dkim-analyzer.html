@@ -1065,5 +1065,6 @@ document.addEventListener('keydown', function(e) {
 })();
 </script>
 <script>(function(){var b=document.getElementById("badge-btn"),p=document.getElementById("badge-popover");if(!b||!p)return;function c(){p.classList.remove("open")}b.addEventListener("click",function(e){e.stopPropagation();p.classList.toggle("open")});document.addEventListener("click",c);document.addEventListener("keydown",function(e){if(e.key==="Escape")c()});})();</script>
+<script>(function(){["domain-input","selector-input"].forEach(function(id){var i=document.getElementById(id);if(i)i.addEventListener("input",function(){var p=this.selectionStart;this.value=this.value.toLowerCase();this.setSelectionRange(p,p);});});}());</script>
 </body>
 </html>
